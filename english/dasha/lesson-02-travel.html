@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A practical English lesson about travel conversations, listening and asking for help.">
+  <title>Lesson 02: Travel in focus</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f4ed;
+      --surface: #fffefa;
+      --ink: #203437;
+      --muted: #526669;
+      --line: #d9e1d9;
+      --teal: #176b65;
+      --teal-dark: #10524e;
+      --coral: #bd634f;
+      --soft-teal: #e8f2ef;
+      --soft-coral: #fbefeb;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.6; }
+    header {
+      padding: 3rem max(1.25rem, calc((100% - 880px) / 2)) 2.5rem;
+      background: #e4efea;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, .9fr); align-items: center; gap: 2rem; }
+    .hero-art { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 12px 30px rgb(32 52 55 / 14%); }
+    .eyebrow { margin: 0 0 .4rem; color: var(--teal-dark); font-size: .82rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { margin: 0; font-size: clamp(2.1rem, 6vw, 3.8rem); }
+    h2 { margin-top: 0; font-size: 1.65rem; }
+    h3 { margin-bottom: .5rem; }
+    main { width: min(880px, 100% - 2rem); margin: 2rem auto 4rem; }
+    .intro, .lesson-section {
+      margin-bottom: 1.25rem;
+      padding: clamp(1.1rem, 4vw, 2rem);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 5px 20px rgb(32 52 55 / 4%);
+    }
+    .intro { border-top: 4px solid var(--coral); }
+    .ru, .small { color: var(--muted); }
+    .small { font-size: .92rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+    .meta li { padding: .3rem .7rem; background: var(--soft-teal); border-radius: 99px; font-size: .9rem; }
+    .progress-wrap { margin: 1.25rem 0; }
+    progress { width: 100%; height: .8rem; accent-color: var(--teal); }
+    .progress-label { display: flex; justify-content: space-between; gap: .5rem; color: var(--muted); font-size: .9rem; }
+    nav h3 { margin: 0 0 .6rem; font-size: 1rem; }
+    nav ul { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+    nav a {
+      display: inline-block;
+      padding: .3rem .7rem;
+      border: 1px solid #cbdcd5;
+      border-radius: 99px;
+      color: var(--teal-dark);
+      font-size: .9rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    nav a:hover { background: var(--soft-teal); text-decoration: underline; }
+    .section-icon {
+      display: inline-flex;
+      width: 2.2rem;
+      height: 2.2rem;
+      align-items: center;
+      justify-content: center;
+      margin-right: .4rem;
+      border-radius: 10px;
+      background: var(--soft-teal);
+      font-size: 1.15rem;
+      vertical-align: .08em;
+    }
+    .phrase-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .75rem; }
+    .phrase { padding: .9rem; border: 1px solid var(--line); border-radius: 12px; background: #f8faf6; }
+    .phrase strong { display: block; color: var(--teal-dark); }
+    .phrase span { display: block; color: var(--muted); font-size: .92rem; }
+    .speakers { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1rem 0; }
+    .speaker {
+      display: flex;
+      align-items: center;
+      gap: .75rem;
+      flex: 1 1 180px;
+      padding: .8rem 1rem;
+      border: 2px solid var(--line);
+      border-radius: 12px;
+      background: #f8faf6;
+    }
+    .speaker.is-speaking { border-color: var(--teal); background: var(--soft-teal); box-shadow: 0 0 0 2px #c7e4dc; }
+    .speaker-emoji { font-size: 2rem; line-height: 1; }
+    .speaker-name, .speaker-state { display: block; }
+    .speaker-state { color: var(--muted); font-size: .88rem; }
+    .speaker.is-speaking .speaker-state { color: var(--teal-dark); font-weight: 700; }
+    fieldset { min-width: 0; margin: 1rem 0; padding: 1rem; border: 1px solid var(--line); border-radius: 12px; }
+    legend { padding: 0 .35rem; font-weight: 700; }
+    label { display: block; margin: .45rem 0; cursor: pointer; }
+    input[type="radio"], input[type="checkbox"] { margin-right: .4rem; accent-color: var(--teal); }
+    button {
+      margin: .3rem .45rem .3rem 0;
+      padding: .65rem 1rem;
+      border: 0;
+      border-radius: 8px;
+      background: var(--teal);
+      color: white;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:hover { background: var(--teal-dark); }
+    button.secondary { background: #e9efec; color: var(--ink); }
+    button.secondary:hover { background: #dce7e2; }
+    a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+    .feedback { min-height: 1.5em; margin: .35rem 0 0; color: var(--teal-dark); font-weight: 600; }
+    .result { margin: .8rem 0; padding: .8rem; background: var(--soft-teal); border-radius: 8px; }
+    .callout { padding: .85rem 1rem; background: var(--soft-coral); border-left: 4px solid var(--coral); border-radius: 4px 8px 8px 4px; }
+    .checkline { margin-top: 1rem; padding-top: .8rem; border-top: 1px solid var(--line); }
+    details { margin-top: 1rem; }
+    summary { width: fit-content; color: var(--teal-dark); font-weight: 700; cursor: pointer; }
+    .transcript { padding: .8rem 1rem; background: #f1f4ef; border-radius: 8px; }
+    .travel-art { display: block; width: 100%; max-width: 600px; height: auto; margin: 1rem auto; border-radius: 12px; }
+    blockquote { margin-left: 0; margin-right: 0; }
+    @media (max-width: 560px) {
+      header { padding-top: 2rem; }
+      .hero { grid-template-columns: 1fr; gap: 1rem; }
+      .intro, .lesson-section { border-radius: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Practical English · Lesson 02</p>
+        <h1>Travel in focus</h1>
+        <p>Find your way, ask for help, and enjoy the journey.</p>
+      </div>
+      <svg class="hero-art" viewBox="0 0 600 380" role="img" aria-labelledby="hero-art-title" xmlns="http://www.w3.org/2000/svg">
+        <title id="hero-art-title">An illustrated travel scene with a suitcase, camera, map, and sun</title>
+        <rect width="600" height="380" fill="#e1e9da"/>
+        <circle cx="465" cy="85" r="52" fill="#e9b18f"/>
+        <path d="M0 265 Q110 185 220 258 T440 247 T600 205 V380 H0Z" fill="#a5bba4"/>
+        <path d="M0 320 Q125 248 240 311 T470 297 T600 270 V380 H0Z" fill="#668e82"/>
+        <path d="M54 120 L205 90 L257 191 L105 225Z" fill="#fffaf0"/>
+        <path d="M67 131 L203 104 L244 184 L108 212Z" fill="#f3e8d8"/>
+        <path d="M103 198 L134 164 L156 176 L183 135 L221 174" fill="none" stroke="#90aa98" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M320 168 V137 Q320 117 342 117 H376 Q398 117 398 137 V168" fill="none" stroke="#345e58" stroke-width="12"/>
+        <rect x="295" y="158" width="130" height="159" rx="18" fill="#be7660"/>
+        <path d="M318 182 V294 M402 182 V294" stroke="#e7ad92" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="316" cy="322" r="9" fill="#345e58"/><circle cx="405" cy="322" r="9" fill="#345e58"/>
+        <rect x="154" y="247" width="122" height="74" rx="12" fill="#294b49"/>
+        <path d="M174 247 L185 233 H219 L230 247" fill="#294b49"/>
+        <circle cx="215" cy="283" r="25" fill="#91aa9c"/><circle cx="215" cy="283" r="15" fill="#345e58"/>
+        <circle cx="258" cy="260" r="4" fill="#e8d4b8"/>
+        <path d="M451 166 Q505 140 550 150" fill="none" stroke="#fffaf0" stroke-width="4" stroke-dasharray="6 9" stroke-linecap="round"/>
+        <path d="M537 143 L570 131 L550 157 L551 148Z" fill="#fffaf0"/>
+      </svg>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="welcome-title">
+      <h2 id="welcome-title">Ready for your next trip, Dasha?</h2>
+      <p class="ru" lang="ru">На этом занятии потренируем полезные фразы для путешествий: как попросить о помощи, переспросить и узнать дорогу. Не нужно говорить идеально — главное, чтобы тебя поняли.</p>
+      <p>By the end, you can practise checking in, asking for directions, and asking someone to repeat. Bring your curiosity and your imagination.</p>
+      <ul class="meta"><li>About 50 minutes</li><li>Speaking + listening</li><li>Teacher-led or self-study</li></ul>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Core sections completed</span><span id="progress-text">0 of 6</span></div>
+        <progress id="progress" value="0" max="6">0 of 6</progress>
+        <p class="small">Tick each section when finished. Progress and answers reset when the page is reloaded.</p>
+      </div>
+      <nav aria-label="Lesson sections">
+        <h3>Find your way around the lesson</h3>
+        <ul>
+          <li><a href="#warmup"><span aria-hidden="true">🌍</span> Warm-up</a></li>
+          <li><a href="#phrases"><span aria-hidden="true">💬</span> Phrases</a></li>
+          <li><a href="#listening"><span aria-hidden="true">🎧</span> Listening</a></li>
+          <li><a href="#grammar"><span aria-hidden="true">✍️</span> Grammar</a></li>
+          <li><a href="#reading"><span aria-hidden="true">📖</span> Reading</a></li>
+          <li><a href="#speaking"><span aria-hidden="true">🗣️</span> Speaking</a></li>
+          <li><a href="#extra"><span aria-hidden="true">📷</span> Extra practice</a></li>
+          <li><a href="#homework"><span aria-hidden="true">📝</span> Homework</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="warmup">
+      <h2 id="warmup"><span class="section-icon" aria-hidden="true">🌍</span> 1. Picture your trip · 5 minutes</h2>
+      <p>Choose an imaginary destination. Talk to your teacher, or say your answers aloud:</p>
+      <ol>
+        <li>Where would you like to go? What would you like to photograph there?</li>
+        <li>What do you usually do on your first day in a new place?</li>
+        <li>When did you last use English while travelling? What was easy or difficult?</li>
+      </ol>
+      <p class="callout"><strong>Useful starts:</strong> I'd like to visit … · I usually … · On my last trip, I …</p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="phrases">
+      <h2 id="phrases"><span class="section-icon" aria-hidden="true">💬</span> 2. Your travel phrase kit · 7 minutes</h2>
+      <p>Read the phrases aloud. Then cover the English and try to remember one phrase for each situation.</p>
+      <div class="phrase-grid">
+        <div class="phrase"><strong>I have a reservation.</strong><span lang="ru">У меня есть бронирование.</span></div>
+        <div class="phrase"><strong>Could you help me, please?</strong><span lang="ru">Не могли бы вы мне помочь?</span></div>
+        <div class="phrase"><strong>Where is the bus stop?</strong><span lang="ru">Где автобусная остановка?</span></div>
+        <div class="phrase"><strong>Could you say that again?</strong><span lang="ru">Не могли бы вы повторить?</span></div>
+        <div class="phrase"><strong>Could you speak more slowly?</strong><span lang="ru">Не могли бы вы говорить медленнее?</span></div>
+        <div class="phrase"><strong>Is it near the station?</strong><span lang="ru">Это рядом со станцией?</span></div>
+      </div>
+      <fieldset data-quiz="phrases" data-answer="b" data-explanation="Ask someone to repeat with: Could you say that again?">
+        <legend>You did not understand the answer. What could you say?</legend>
+        <label><input type="radio" name="phrase1" value="a"> I have a reservation.</label>
+        <label><input type="radio" name="phrase1" value="b"> Could you say that again?</label>
+        <label><input type="radio" name="phrase1" value="c"> Where is the bus stop?</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <button type="button" data-check="phrases">Check phrase</button>
+      <div class="result" id="result-phrases" aria-live="polite">Not checked yet.</div>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="listening">
+      <h2 id="listening"><span class="section-icon" aria-hidden="true">🎧</span> 3. Listen: checking in · 9 minutes</h2>
+      <p>You are arriving at a hotel. First listen for the main idea; then listen again for the details. You can listen as many times as you need.</p>
+      <div class="speakers" aria-label="Conversation speakers">
+        <div class="speaker" data-speaker-card="guest">
+          <span class="speaker-emoji" aria-hidden="true">🙋‍♀️</span>
+          <span><strong class="speaker-name">Guest</strong><span class="speaker-state">Ready</span></span>
+        </div>
+        <div class="speaker" data-speaker-card="receptionist">
+          <span class="speaker-emoji" aria-hidden="true">🧑‍💼</span>
+          <span><strong class="speaker-name">Receptionist</strong><span class="speaker-state">Ready</span></span>
+        </div>
+      </div>
+      <button type="button" id="play-audio">▶ Play the conversation</button>
+      <button type="button" class="secondary" id="stop-audio">Stop</button>
+      <p class="small" id="audio-status" aria-live="polite">If playback is unavailable, ask someone to read the transcript aloud twice.</p>
+      <p class="small" id="voice-status" aria-live="polite"></p>
+      <fieldset data-quiz="listening" data-answer="a" data-explanation="The guest has a reservation for two nights.">
+        <legend>1. How many nights is the guest staying?</legend>
+        <label><input type="radio" name="listen1" value="a"> Two nights</label>
+        <label><input type="radio" name="listen1" value="b"> Three nights</label>
+        <label><input type="radio" name="listen1" value="c"> One week</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="listening" data-answer="c" data-explanation="The receptionist says the room will be ready at four.">
+        <legend>2. When will the room be ready?</legend>
+        <label><input type="radio" name="listen2" value="a"> At two</label>
+        <label><input type="radio" name="listen2" value="b"> At three</label>
+        <label><input type="radio" name="listen2" value="c"> At four</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="listening" data-answer="b" data-explanation="The guest asks about the bus stop and asks the receptionist to repeat.">
+        <legend>3. What does the guest ask about?</legend>
+        <label><input type="radio" name="listen3" value="a"> A museum ticket</label>
+        <label><input type="radio" name="listen3" value="b"> The bus stop</label>
+        <label><input type="radio" name="listen3" value="c"> A photography class</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <button type="button" data-check="listening">Check listening answers</button>
+      <div class="result" id="result-listening" aria-live="polite">Not checked yet.</div>
+      <details>
+        <summary>Open the transcript after listening</summary>
+        <div class="transcript" id="listening-transcript">
+          <p data-speaker="guest"><strong>Guest:</strong> <span>Hello. I have a reservation for two nights.</span></p>
+          <p data-speaker="receptionist"><strong>Receptionist:</strong> <span>Welcome! Your room will be ready at four. Would you like to leave your bag here?</span></p>
+          <p data-speaker="guest"><strong>Guest:</strong> <span>Yes, please. Where is the bus stop?</span></p>
+          <p data-speaker="receptionist"><strong>Receptionist:</strong> <span>It's opposite the museum, next to the café.</span></p>
+          <p data-speaker="guest"><strong>Guest:</strong> <span>Could you say that again, please?</span></p>
+          <p data-speaker="receptionist"><strong>Receptionist:</strong> <span>Of course. The bus stop is opposite the museum, next to the café.</span></p>
+        </div>
+      </details>
+      <p class="small">Browser voices vary. If audio is unclear, listen again or have someone read it aloud.</p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="grammar">
+      <h2 id="grammar"><span class="section-icon" aria-hidden="true">✍️</span> 4. Ask politely · 8 minutes</h2>
+      <p>For a polite request, use <strong>Could you + verb …?</strong> For a place, use <strong>Where is …?</strong> To ask whether something is true, use <strong>Is it …?</strong></p>
+      <p class="callout"><strong>Notice:</strong> Could you <em>help</em> me? · Where <em>is</em> the station? · <em>Is</em> it near here?</p>
+      <fieldset data-quiz="grammar" data-answer="b" data-explanation="After could you, use the base verb: help.">
+        <legend>1. Could you ___ me, please?</legend>
+        <label><input type="radio" name="grammar1" value="a"> helping</label>
+        <label><input type="radio" name="grammar1" value="b"> help</label>
+        <label><input type="radio" name="grammar1" value="c"> helps</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="grammar" data-answer="a" data-explanation="Ask about a place with: Where is the station?">
+        <legend>2. ___ the station?</legend>
+        <label><input type="radio" name="grammar2" value="a"> Where is</label>
+        <label><input type="radio" name="grammar2" value="b"> Where are</label>
+        <label><input type="radio" name="grammar2" value="c"> Where do</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="grammar" data-answer="c" data-explanation="Use 'Is it …?' to ask a yes/no question about the place.">
+        <legend>3. ___ near the museum?</legend>
+        <label><input type="radio" name="grammar3" value="a"> It is</label>
+        <label><input type="radio" name="grammar3" value="b"> Does it</label>
+        <label><input type="radio" name="grammar3" value="c"> Is it</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <button type="button" data-check="grammar">Check grammar answers</button>
+      <div class="result" id="result-grammar" aria-live="polite">Not checked yet.</div>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="reading">
+      <h2 id="reading"><span class="section-icon" aria-hidden="true">📖</span> 5. Read: a message from your hotel · 6 minutes</h2>
+      <blockquote class="transcript">
+        Welcome! Check-in starts at 4 p.m. If you arrive early, you can leave your bag at reception. Breakfast is served from 7 to 10 a.m. in the café next door. To reach the old town, take bus 12 from the stop opposite the museum. It takes about 15 minutes.
+      </blockquote>
+      <fieldset data-quiz="reading" data-answer="b" data-explanation="The message says you can leave your bag at reception if you arrive early.">
+        <legend>1. What can you do if you arrive before check-in?</legend>
+        <label><input type="radio" name="reading1" value="a"> Have breakfast in your room</label>
+        <label><input type="radio" name="reading1" value="b"> Leave your bag at reception</label>
+        <label><input type="radio" name="reading1" value="c"> Check in at 7 a.m.</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="reading" data-answer="c" data-explanation="Take bus 12 to reach the old town.">
+        <legend>2. Which bus goes to the old town?</legend>
+        <label><input type="radio" name="reading2" value="a"> Bus 7</label>
+        <label><input type="radio" name="reading2" value="b"> Bus 10</label>
+        <label><input type="radio" name="reading2" value="c"> Bus 12</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <button type="button" data-check="reading">Check reading answers</button>
+      <div class="result" id="result-reading" aria-live="polite">Not checked yet.</div>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="speaking">
+      <h2 id="speaking"><span class="section-icon" aria-hidden="true">🗣️</span> 6. Your turn: travel conversations · 12 minutes</h2>
+      <p>Practise with your teacher or speak both parts aloud. Start with the phrase kit if helpful, then try again without looking.</p>
+      <h3>At the hotel</h3>
+      <p>You arrive early with a reservation. Greet the receptionist, explain that you have a reservation, and ask to leave your bag. Ask when your room will be ready.</p>
+      <p class="callout"><strong>Start here:</strong> Hello, I have a reservation. Could I …? When will …?</p>
+      <h3>Finding a photo spot</h3>
+      <p>You would like to photograph the old town. Ask someone where the bus stop is and whether it is near the museum. Ask them to repeat one answer, then thank them.</p>
+      <p class="callout"><strong>Try:</strong> Excuse me, where is …? · Is it near …? · Could you say that again? · Thank you!</p>
+      <p>Switch roles if you can. What phrase would you like to remember on your next trip?</p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="extra">
+      <h2 id="extra"><span class="section-icon" aria-hidden="true">📷</span> Optional extra practice</h2>
+      <p>Choose one activity for another day or an extra challenge.</p>
+      <h3>A. Plan a photo walk</h3>
+      <svg class="travel-art" viewBox="0 0 600 230" role="img" aria-labelledby="route-title" xmlns="http://www.w3.org/2000/svg">
+        <title id="route-title">Illustrated route from a hotel to a café and then the old town</title>
+        <rect width="600" height="230" rx="18" fill="#edf3ec"/>
+        <path d="M95 123 C165 65 235 167 300 113 S438 65 510 118" fill="none" stroke="#c27c66" stroke-width="5" stroke-dasharray="8 10" stroke-linecap="round"/>
+        <circle cx="95" cy="123" r="29" fill="#fffefa" stroke="#7ea395" stroke-width="3"/>
+        <path d="M80 134 V113 L95 103 L110 113 V134 M90 134 V122 H100 V134" fill="none" stroke="#345e58" stroke-width="4" stroke-linejoin="round"/>
+        <circle cx="300" cy="113" r="29" fill="#fffefa" stroke="#7ea395" stroke-width="3"/>
+        <path d="M287 106 H309 V117 Q309 127 298 127 Q287 127 287 117Z M309 109 Q320 109 316 118 Q314 121 309 121 M285 132 H311" fill="none" stroke="#345e58" stroke-width="4" stroke-linecap="round"/>
+        <circle cx="510" cy="118" r="29" fill="#fffefa" stroke="#7ea395" stroke-width="3"/>
+        <path d="M495 131 V112 L510 101 L525 112 V131 M491 131 H529 M505 131 V120 H515 V131" fill="none" stroke="#345e58" stroke-width="4" stroke-linejoin="round"/>
+        <g fill="#345e58" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle">
+          <text x="95" y="186">Hotel</text><text x="300" y="176">Café</text><text x="510" y="181">Old town</text>
+        </g>
+      </svg>
+      <p>Imagine this route. Say what you want to photograph at each stop and ask one question at each place. Use <em>Where is …?</em> or <em>Could you …?</em></p>
+      <h3>B. A change of plans</h3>
+      <p>Your bus is late. Ask for help, ask when the next bus leaves, and ask someone to speak more slowly. What will you photograph while you wait?</p>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="homework">
+      <h2 id="homework"><span class="section-icon" aria-hidden="true">📝</span> Homework: your travel mini-dialogue · 15 minutes</h2>
+      <ol>
+        <li>Choose a hotel, station, café, or photo spot in an imaginary place. Write a dialogue of 6–8 short lines between you and a local person.</li>
+        <li>Include one polite request with <em>Could you …?</em>, one question about a place, and one request to repeat or speak more slowly.</li>
+        <li>Read both parts aloud twice. The second time, try looking at your notes less. Bring your dialogue to the next lesson.</li>
+      </ol>
+      <p class="callout"><strong>Start if useful:</strong> “Excuse me, where is …?” / “It's …” / “Could you say that again, please?”</p>
+      <p class="small">Use an imaginary trip; you do not need to share real travel details.</p>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="wrap">
+      <h2 id="wrap"><span class="section-icon" aria-hidden="true">🌿</span> Before you go · 3 minutes</h2>
+      <p>Say one sentence you can use on a trip and one thing you would like to practise again. Your teacher can help you choose the next step.</p>
+      <p class="small">This page does not send or store your answers. To keep a record, write down the phrases you want to remember before closing it.</p>
+    </section>
+  </main>
+
+  <script>
+    const audioStatus = document.getElementById("audio-status");
+    const voiceStatus = document.getElementById("voice-status");
+    const dialogue = [...document.querySelectorAll("#listening-transcript [data-speaker]")].map(line => ({
+      speaker: line.dataset.speaker,
+      text: line.querySelector("span").textContent
+    }));
+    let playbackId = 0;
+    let currentUtterance = null;
+
+    function showSpeaker(speaker) {
+      document.querySelectorAll("[data-speaker-card]").forEach(card => {
+        const active = card.dataset.speakerCard === speaker;
+        card.classList.toggle("is-speaking", active);
+        card.querySelector(".speaker-state").textContent = active ? "Speaking now" : "Ready";
+      });
+    }
+
+    document.getElementById("play-audio").addEventListener("click", () => {
+      if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        showSpeaker(null);
+        voiceStatus.textContent = "";
+        audioStatus.textContent = "Audio is not available in this browser. Ask someone to read the transcript aloud twice.";
+        return;
+      }
+      const thisPlayback = ++playbackId;
+      window.speechSynthesis.cancel();
+      showSpeaker(null);
+      audioStatus.textContent = "Starting the conversation…";
+      const englishVoices = window.speechSynthesis.getVoices().filter(voice => /^en(-|_)/i.test(voice.lang));
+      const guestVoice = englishVoices[0];
+      const receptionistVoice = englishVoices.find(voice =>
+        (voice.voiceURI || `${voice.name}:${voice.lang}`) !== (guestVoice.voiceURI || `${guestVoice.name}:${guestVoice.lang}`)
+      );
+      voiceStatus.textContent = receptionistVoice
+        ? ""
+        : "Two English voices are not available on this device. The speakers will use the same voice with different pitches.";
+
+      function speakTurn(index) {
+        if (thisPlayback !== playbackId) return;
+        if (index === dialogue.length) {
+          currentUtterance = null;
+          showSpeaker(null);
+          audioStatus.textContent = "Finished. Replay if you would like to hear it again.";
+          return;
+        }
+        const turn = dialogue[index];
+        const utterance = new SpeechSynthesisUtterance(turn.text);
+        currentUtterance = utterance;
+        utterance.lang = "en-GB";
+        utterance.rate = 0.88;
+        utterance.pitch = turn.speaker === "guest" ? 1.1 : 0.9;
+        const voice = turn.speaker === "guest" ? guestVoice : (receptionistVoice || guestVoice);
+        if (voice) utterance.voice = voice;
+        utterance.onstart = () => {
+          if (thisPlayback !== playbackId) return;
+          showSpeaker(turn.speaker);
+          audioStatus.textContent = `${turn.speaker === "guest" ? "Guest" : "Receptionist"} is speaking.`;
+        };
+        utterance.onend = () => {
+          if (thisPlayback === playbackId) speakTurn(index + 1);
+        };
+        utterance.onerror = () => {
+          if (thisPlayback !== playbackId) return;
+          currentUtterance = null;
+          showSpeaker(null);
+          audioStatus.textContent = "Audio could not play. Ask someone to read the transcript aloud twice.";
+        };
+        window.speechSynthesis.speak(utterance);
+      }
+
+      speakTurn(0);
+    });
+
+    document.getElementById("stop-audio").addEventListener("click", () => {
+      playbackId += 1;
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      currentUtterance = null;
+      showSpeaker(null);
+      audioStatus.textContent = "Audio stopped.";
+    });
+
+    document.querySelectorAll("[data-check]").forEach(button => {
+      button.addEventListener("click", () => {
+        const section = button.dataset.check;
+        const questions = [...document.querySelectorAll(`[data-quiz="${section}"]`)];
+        let answered = 0;
+        let correct = 0;
+        questions.forEach(question => {
+          const answer = question.querySelector("input:checked");
+          const feedback = question.querySelector(".feedback");
+          if (!answer) {
+            feedback.textContent = "Not answered yet.";
+            return;
+          }
+          answered += 1;
+          if (answer.value === question.dataset.answer) {
+            correct += 1;
+            feedback.textContent = `Correct. ${question.dataset.explanation}`;
+          } else {
+            feedback.textContent = `Have another look. ${question.dataset.explanation}`;
+          }
+        });
+        document.getElementById(`result-${section}`).textContent =
+          `${correct} correct; ${answered} of ${questions.length} answered. You can try again.`;
+      });
+    });
+
+    document.querySelectorAll("[data-complete]").forEach(item => {
+      item.addEventListener("change", () => {
+        const completed = document.querySelectorAll("[data-complete]:checked").length;
+        document.getElementById("progress").value = completed;
+        document.getElementById("progress-text").textContent = `${completed} of 6`;
+      });
+    });
+  </script>
+</body>
+</html>
