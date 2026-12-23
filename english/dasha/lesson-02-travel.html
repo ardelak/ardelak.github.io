@@ -125,6 +125,14 @@
     summary { width: fit-content; color: var(--teal-dark); font-weight: 700; cursor: pointer; }
     .transcript { padding: .8rem 1rem; background: #f1f4ef; border-radius: 8px; }
     .travel-art { display: block; width: 100%; max-width: 600px; height: auto; margin: 1rem auto; border-radius: 12px; }
+    .destination-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: .75rem; margin: 1rem 0; }
+    .destination-grid figure, .scene { margin: 0; }
+    .destination-grid svg, .scene svg { display: block; width: 100%; height: auto; border-radius: 10px; }
+    .destination-grid figcaption { margin-top: .25rem; font-size: .9rem; font-weight: 600; }
+    .word-bank { columns: 2 180px; padding-left: 1.4rem; }
+    .word-bank li { break-inside: avoid; }
+    .scene { margin: 1.25rem 0; }
+    .scene figcaption { margin-top: .4rem; font-weight: 700; }
     blockquote { margin-left: 0; margin-right: 0; }
     @media (max-width: 560px) {
       header { padding-top: 2rem; }
@@ -168,7 +176,7 @@
     <section class="intro" aria-labelledby="welcome-title">
       <h2 id="welcome-title">Ready for your next trip, Dasha?</h2>
       <p class="ru" lang="ru">На этом занятии потренируем полезные фразы для путешествий: как попросить о помощи, переспросить и узнать дорогу. Не нужно говорить идеально — главное, чтобы тебя поняли.</p>
-      <p>By the end, you can practise checking in, asking for directions, and asking someone to repeat. Bring your curiosity and your imagination.</p>
+      <p>By the end, you can practise checking in, asking for directions, asking someone to repeat, and describing what people are doing now. Bring your curiosity and your imagination.</p>
       <ul class="meta"><li>About 50 minutes</li><li>Speaking + listening</li><li>Teacher-led or self-study</li></ul>
       <div class="progress-wrap">
         <div class="progress-label"><span>Core sections completed</span><span id="progress-text">0 of 6</span></div>
@@ -194,8 +202,67 @@
       <h2 id="warmup"><span class="section-icon" aria-hidden="true">🌍</span> 1. Picture your trip · 5 minutes</h2>
       <p>Choose an imaginary destination. Talk to your teacher, or say your answers aloud:</p>
       <ol>
-        <li>Where would you like to go? What would you like to photograph there?</li>
-        <li>What do you usually do on your first day in a new place?</li>
+        <li>
+          Where would you like to go? What would you like to photograph there?
+          <div class="destination-grid">
+            <figure>
+              <svg viewBox="0 0 200 130" role="img" aria-label="Paris, with the Eiffel Tower and city buildings" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="130" fill="#d9eae8"/><circle cx="158" cy="27" r="15" fill="#efb598"/>
+                <path d="M0 104 H200 V130 H0Z" fill="#a2bba9"/><path d="M0 69 H35 V104 H0 M165 76 H200 V104 H165" fill="#e1c4aa"/>
+                <path d="M100 18 L86 85 L73 105 M100 18 L114 85 L127 105 M81 91 H119 M90 57 H110 M84 104 Q100 83 116 104" fill="none" stroke="#526d67" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+              <figcaption>Paris, France</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="0 0 200 130" role="img" aria-label="A beach in the Maldives, with palm trees and blue sea" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="130" fill="#d5efec"/><circle cx="157" cy="25" r="14" fill="#f3bd88"/>
+                <path d="M0 62 H200 V105 H0Z" fill="#70b7bb"/><path d="M0 105 Q100 76 200 99 V130 H0Z" fill="#f4dfb6"/>
+                <path d="M48 112 Q61 70 53 38" fill="none" stroke="#846b55" stroke-width="7"/><path d="M53 39 Q28 20 17 42 M53 39 Q45 13 35 17 M53 39 Q69 15 83 22 M53 39 Q78 32 91 48" fill="none" stroke="#4f8d72" stroke-width="7" stroke-linecap="round"/>
+              </svg>
+              <figcaption>The Maldives</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="0 0 200 130" role="img" aria-label="The Swiss Alps, with snowy mountains and a lake" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="130" fill="#dcebe9"/><circle cx="161" cy="26" r="13" fill="#f0c4a0"/>
+                <path d="M0 93 L55 28 L101 91 L139 41 L200 100 V130 H0Z" fill="#8ca99f"/><path d="M36 50 L55 28 L74 54 L62 49 L55 55 L48 48Z M125 59 L139 41 L154 60 L144 56 L139 61 L134 56Z" fill="#fffefa"/>
+                <path d="M0 102 Q75 89 200 102 V130 H0Z" fill="#77b2b1"/>
+              </svg>
+              <figcaption>The Swiss Alps</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="0 0 200 130" role="img" aria-label="Kyoto, with a pagoda and cherry blossoms" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="130" fill="#eee7e2"/><circle cx="154" cy="26" r="14" fill="#f0b5a2"/>
+                <path d="M0 105 H200 V130 H0Z" fill="#abc2a9"/><path d="M68 102 V42 H132 V102 M58 69 H142 L132 60 H68Z M64 46 H136 L125 37 H75Z M74 27 H126 L116 19 H84Z" fill="#c87968" stroke="#725a52" stroke-width="3"/>
+                <path d="M99 19 V8 M90 102 V79 H110 V102" fill="none" stroke="#725a52" stroke-width="4"/><path d="M12 102 Q31 72 26 38" fill="none" stroke="#806a60" stroke-width="5"/>
+                <g fill="#eebfc1"><circle cx="20" cy="32" r="12"/><circle cx="35" cy="29" r="13"/><circle cx="43" cy="40" r="10"/><circle cx="13" cy="45" r="10"/></g>
+              </svg>
+              <figcaption>Kyoto, Japan</figcaption>
+            </figure>
+            <figure>
+              <svg viewBox="0 0 200 130" role="img" aria-label="The Sahara Desert, with sand dunes and a camel" xmlns="http://www.w3.org/2000/svg">
+                <rect width="200" height="130" fill="#f6ded0"/><circle cx="154" cy="30" r="17" fill="#e9a47e"/>
+                <path d="M0 82 Q47 44 104 82 T200 68 V130 H0Z" fill="#e6bb86"/><path d="M0 107 Q73 70 130 102 T200 91 V130 H0Z" fill="#c9936f"/>
+                <path d="M53 79 Q61 62 70 75 Q78 62 86 76 L98 79 L103 67 L110 68 L108 84 L97 87 L94 102 M61 84 L58 102 M77 85 L79 102" fill="none" stroke="#705a4d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <figcaption>The Sahara Desert</figcaption>
+            </figure>
+          </div>
+          <p class="small">Choose a picture or your own destination. Try: “I'd like to visit … because … I'd like to photograph …”</p>
+        </li>
+        <li>
+          What do you usually do on your first day in a new place?
+          <details>
+            <summary>Show 20 ideas for your first day</summary>
+            <ul class="word-bank">
+              <li>check into a hotel</li><li>leave my bags</li><li>unpack my suitcase</li><li>take a rest</li>
+              <li>look at a map</li><li>ask for directions</li><li>find a bus stop</li><li>buy a transport ticket</li>
+              <li>take a bus</li><li>go for a walk</li><li>explore the neighbourhood</li><li>visit a museum</li>
+              <li>see a famous landmark</li><li>take photos</li><li>find a café</li><li>try local food</li>
+              <li>buy some water</li><li>talk to local people</li><li>watch the sunset</li><li>plan the next day</li>
+            </ul>
+          </details>
+          <p class="small">Try: “First, I usually … Then I …” Choose your own ideas too.</p>
+        </li>
         <li>When did you last use English while travelling? What was easy or difficult?</li>
       </ol>
       <p class="callout"><strong>Useful starts:</strong> I'd like to visit … · I usually … · On my last trip, I …</p>
@@ -212,15 +279,52 @@
         <div class="phrase"><strong>Could you say that again?</strong><span lang="ru">Не могли бы вы повторить?</span></div>
         <div class="phrase"><strong>Could you speak more slowly?</strong><span lang="ru">Не могли бы вы говорить медленнее?</span></div>
         <div class="phrase"><strong>Is it near the station?</strong><span lang="ru">Это рядом со станцией?</span></div>
+        <div class="phrase"><strong>Could I leave my bag here?</strong><span lang="ru">Можно оставить здесь сумку?</span></div>
+        <div class="phrase"><strong>When is check-in?</strong><span lang="ru">Когда заселение?</span></div>
+        <div class="phrase"><strong>How do I get to the old town?</strong><span lang="ru">Как добраться до старого города?</span></div>
+        <div class="phrase"><strong>Which bus goes to the museum?</strong><span lang="ru">Какой автобус идёт до музея?</span></div>
+        <div class="phrase"><strong>How much is a ticket?</strong><span lang="ru">Сколько стоит билет?</span></div>
+        <div class="phrase"><strong>Can I pay by card?</strong><span lang="ru">Можно заплатить картой?</span></div>
+        <div class="phrase"><strong>What time does it open?</strong><span lang="ru">Во сколько это открывается?</span></div>
+        <div class="phrase"><strong>May I take a photo?</strong><span lang="ru">Можно сфотографировать?</span></div>
       </div>
       <fieldset data-quiz="phrases" data-answer="b" data-explanation="Ask someone to repeat with: Could you say that again?">
-        <legend>You did not understand the answer. What could you say?</legend>
+        <legend>1. You did not understand the answer. What could you say?</legend>
         <label><input type="radio" name="phrase1" value="a"> I have a reservation.</label>
         <label><input type="radio" name="phrase1" value="b"> Could you say that again?</label>
         <label><input type="radio" name="phrase1" value="c"> Where is the bus stop?</label>
         <p class="feedback" aria-live="polite"></p>
       </fieldset>
-      <button type="button" data-check="phrases">Check phrase</button>
+      <fieldset data-quiz="phrases" data-answer="c" data-explanation="At the hotel, ask: Could I leave my bag here?">
+        <legend>2. You arrive before check-in and do not want to carry your bag. What could you ask?</legend>
+        <label><input type="radio" name="phrase2" value="a"> Can I pay by card?</label>
+        <label><input type="radio" name="phrase2" value="b"> What time does it open?</label>
+        <label><input type="radio" name="phrase2" value="c"> Could I leave my bag here?</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="phrases" data-answer="a" data-explanation="To find the right bus, ask: Which bus goes to the museum?">
+        <legend>3. You want to travel to the museum by bus. What could you ask?</legend>
+        <label><input type="radio" name="phrase3" value="a"> Which bus goes to the museum?</label>
+        <label><input type="radio" name="phrase3" value="b"> When is check-in?</label>
+        <label><input type="radio" name="phrase3" value="c"> May I take a photo?</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="phrases" data-answer="b" data-explanation="To find out the price, ask: How much is a ticket?">
+        <legend>4. You want to know the price before buying a ticket. What could you ask?</legend>
+        <label><input type="radio" name="phrase4" value="a"> What time does it open?</label>
+        <label><input type="radio" name="phrase4" value="b"> How much is a ticket?</label>
+        <label><input type="radio" name="phrase4" value="c"> Is it near the station?</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="phrases" data-answer="c" data-explanation="To ask permission, say: May I take a photo?">
+        <legend>5. You want to ask permission to photograph inside a museum. What could you say?</legend>
+        <label><input type="radio" name="phrase5" value="a"> I have a reservation.</label>
+        <label><input type="radio" name="phrase5" value="b"> Could you speak more slowly?</label>
+        <label><input type="radio" name="phrase5" value="c"> May I take a photo?</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <p class="small">Then choose two other phrases and imagine when you might use them. Try again without looking at the kit.</p>
+      <button type="button" data-check="phrases">Check phrases</button>
       <div class="result" id="result-phrases" aria-live="polite">Not checked yet.</div>
       <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
     </section>
@@ -335,15 +439,70 @@
     </section>
 
     <section class="lesson-section" aria-labelledby="speaking">
-      <h2 id="speaking"><span class="section-icon" aria-hidden="true">🗣️</span> 6. Your turn: travel conversations · 12 minutes</h2>
-      <p>Practise with your teacher or speak both parts aloud. Start with the phrase kit if helpful, then try again without looking.</p>
-      <h3>At the hotel</h3>
-      <p>You arrive early with a reservation. Greet the receptionist, explain that you have a reservation, and ask to leave your bag. Ask when your room will be ready.</p>
-      <p class="callout"><strong>Start here:</strong> Hello, I have a reservation. Could I …? When will …?</p>
-      <h3>Finding a photo spot</h3>
-      <p>You would like to photograph the old town. Ask someone where the bus stop is and whether it is near the museum. Ask them to repeat one answer, then thank them.</p>
-      <p class="callout"><strong>Try:</strong> Excuse me, where is …? · Is it near …? · Could you say that again? · Thank you!</p>
-      <p>Switch roles if you can. What phrase would you like to remember on your next trip?</p>
+      <h2 id="speaking"><span class="section-icon" aria-hidden="true">🗣️</span> 6. Your turn: what's happening now? · 12 minutes</h2>
+      <p>Look at each travel picture. Say what <strong>every person</strong> is doing right now. Speak to your teacher or answer aloud.</p>
+      <div class="callout">
+        <strong>Present continuous: quick rules</strong>
+        <ul>
+          <li>Use it for an action happening <strong>now</strong>: subject + <strong>am / is / are</strong> + verb<strong>-ing</strong>.</li>
+          <li>I <strong>am</strong> walking. He / she <strong>is</strong> walking. We / you / they <strong>are</strong> walking.</li>
+          <li>Usually add <strong>-ing</strong>: walk → walking. Drop a final <strong>e</strong>: take → taking. Sometimes double the final consonant: sit → sitting.</li>
+          <li>Negative: She <strong>isn't</strong> sleeping. Question: <strong>Is</strong> she sleeping? Yes, she is. / No, she isn't.</li>
+        </ul>
+        <span lang="ru">Present continuous описывает действие, которое происходит сейчас.</span>
+      </div>
+      <p><strong>Model:</strong> “What is the guide doing?” “She is talking to a tourist.”</p>
+      <p class="small">Useful frames: “What is … doing?” · “He / She is …” · “They are …” · “Is …?” · “No, … isn't. … is …”</p>
+
+      <figure class="scene">
+        <svg viewBox="0 0 600 240" role="img" aria-labelledby="scene1-title" xmlns="http://www.w3.org/2000/svg">
+          <title id="scene1-title">At a station: Mia is taking a photo and Leo is pulling a suitcase.</title>
+          <rect width="600" height="240" fill="#e1efeb"/><path d="M0 180 H600 V240 H0Z" fill="#c6d6c6"/>
+          <path d="M20 180 V55 H175 V180 M32 55 L98 15 L163 55 M50 180 V97 H92 V180 M110 88 H152 V130 H110Z" fill="#f3e5d6" stroke="#90a99e" stroke-width="4"/>
+          <circle cx="265" cy="68" r="17" fill="#d9a98b"/><path d="M265 87 V140 M265 102 L291 88 M265 106 L290 93 M265 140 L249 177 M265 140 L280 177" fill="none" stroke="#547b73" stroke-width="10" stroke-linecap="round"/>
+          <rect x="286" y="77" width="31" height="22" rx="3" fill="#345e58"/><circle cx="301" cy="88" r="6" fill="#b9d1c6"/>
+          <circle cx="423" cy="68" r="17" fill="#c99477"/><path d="M423 87 V140 M423 103 L398 124 M423 103 L449 120 M423 140 L406 176 M423 140 L442 174" fill="none" stroke="#bd7863" stroke-width="10" stroke-linecap="round"/>
+          <path d="M449 120 L468 150 H485" fill="none" stroke="#526d67" stroke-width="4"/><rect x="476" y="148" width="40" height="42" rx="5" fill="#c98d72"/><circle cx="484" cy="192" r="4" fill="#526d67"/><circle cx="508" cy="192" r="4" fill="#526d67"/>
+          <g fill="#203437" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="265" y="222">Mia</text><text x="423" y="222">Leo</text></g>
+        </svg>
+        <figcaption>Picture 1 · At the station</figcaption>
+        <p>What is Mia doing? What is Leo doing?</p>
+      </figure>
+
+      <figure class="scene">
+        <svg viewBox="0 0 600 240" role="img" aria-labelledby="scene2-title" xmlns="http://www.w3.org/2000/svg">
+          <title id="scene2-title">In the old town: Anna is reading a map and Ben is eating a sandwich.</title>
+          <rect width="600" height="240" fill="#f4e9dc"/><path d="M0 180 H600 V240 H0Z" fill="#d8dfce"/>
+          <path d="M30 180 V66 L105 30 L180 66 V180 M55 94 H83 V125 H55Z M127 94 H155 V125 H127Z" fill="#e5c4ad" stroke="#bd9b86" stroke-width="4"/>
+          <circle cx="260" cy="65" r="17" fill="#d4a080"/><path d="M260 84 V140 M260 102 L230 115 M260 102 L291 115 M260 140 L244 177 M260 140 L276 177" fill="none" stroke="#668f84" stroke-width="10" stroke-linecap="round"/>
+          <path d="M218 98 L238 94 L258 99 L278 94 L299 98 V133 L278 129 L258 134 L238 129 L218 133Z" fill="#fffaf0" stroke="#a8b8a4" stroke-width="3"/><path d="M238 95 V130 M278 95 V130" stroke="#a8b8a4" stroke-width="2"/>
+          <circle cx="420" cy="65" r="17" fill="#d8aa8d"/><path d="M420 84 V140 M420 103 L443 88 M420 105 L398 125 M420 140 L404 177 M420 140 L436 177" fill="none" stroke="#c27a65" stroke-width="10" stroke-linecap="round"/>
+          <path d="M435 75 L457 81 L440 94Z" fill="#e6b96d" stroke="#916d50" stroke-width="3"/>
+          <g fill="#203437" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="260" y="222">Anna</text><text x="420" y="222">Ben</text></g>
+        </svg>
+        <figcaption>Picture 2 · In the old town</figcaption>
+        <p>What is Anna doing? What is Ben doing?</p>
+      </figure>
+
+      <figure class="scene">
+        <svg viewBox="0 0 600 240" role="img" aria-labelledby="scene3-title" xmlns="http://www.w3.org/2000/svg">
+          <title id="scene3-title">In a park: Sara is riding a bicycle and Tom is walking a dog.</title>
+          <rect width="600" height="240" fill="#e3efe4"/><path d="M0 180 H600 V240 H0Z" fill="#c2d5ba"/>
+          <path d="M70 180 V80" stroke="#8e8067" stroke-width="12"/><g fill="#8eb59a"><circle cx="70" cy="64" r="34"/><circle cx="44" cy="83" r="25"/><circle cx="98" cy="83" r="26"/></g>
+          <g fill="none" stroke="#526f68" stroke-width="5"><circle cx="197" cy="169" r="27"/><circle cx="294" cy="169" r="27"/><path d="M197 169 L232 125 L261 169 H197 L248 137 L294 169 L277 118 H265"/></g>
+          <circle cx="236" cy="70" r="16" fill="#d6a489"/><path d="M236 87 L250 118 L275 119 M249 119 L229 141 L259 163 M249 119 L264 145" fill="none" stroke="#bd7863" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="407" cy="68" r="17" fill="#c99a7c"/><path d="M407 87 V140 M407 101 L430 120 M407 102 L386 119 M407 140 L389 178 M407 140 L426 175" fill="none" stroke="#59877d" stroke-width="10" stroke-linecap="round"/>
+          <path d="M430 120 Q462 129 480 157" fill="none" stroke="#705a4d" stroke-width="3"/><path d="M470 159 Q474 146 492 150 L511 157 L522 150 L530 157 L524 165 H515 L510 182 M479 165 L475 182 M501 165 L501 182 M470 157 L461 148" fill="none" stroke="#856a57" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#203437" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle"><text x="245" y="222">Sara</text><text x="407" y="222">Tom</text></g>
+        </svg>
+        <figcaption>Picture 3 · In the park</figcaption>
+        <p>What is Sara doing? What is Tom doing?</p>
+      </figure>
+      <details>
+        <summary>Show action words if you need help</summary>
+        <p>take a photo · pull a suitcase · read a map · eat a sandwich · ride a bicycle · walk a dog</p>
+      </details>
+      <p>Now ask and answer one yes/no question about each picture. Then describe the people again without looking at the rules or action words.</p>
       <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
     </section>
 
@@ -371,14 +530,15 @@
     </section>
 
     <section class="lesson-section" aria-labelledby="homework">
-      <h2 id="homework"><span class="section-icon" aria-hidden="true">📝</span> Homework: your travel mini-dialogue · 15 minutes</h2>
+      <h2 id="homework"><span class="section-icon" aria-hidden="true">📝</span> Homework: a picture with a story · 15 minutes</h2>
       <ol>
-        <li>Choose a hotel, station, café, or photo spot in an imaginary place. Write a dialogue of 6–8 short lines between you and a local person.</li>
-        <li>Include one polite request with <em>Could you …?</em>, one question about a place, and one request to repeat or speak more slowly.</li>
-        <li>Read both parts aloud twice. The second time, try looking at your notes less. Bring your dialogue to the next lesson.</li>
+        <li>Choose a travel photo with at least one person in it, or use one of the pictures in section 6. You can also imagine your own scene.</li>
+        <li>Speak for about one minute: describe the place, what you can see, and what the people are doing now. Use the present continuous: <em>is / are + verb-ing</em>.</li>
+        <li>Invent a little story: who might the people be, and what might happen next? Say which detail you would like to photograph and why.</li>
+        <li>Practise twice. You can make a few notes; the second time, try speaking without looking at them. Bring your picture or describe your imagined scene in the next lesson.</li>
       </ol>
-      <p class="callout"><strong>Start if useful:</strong> “Excuse me, where is …?” / “It's …” / “Could you say that again, please?”</p>
-      <p class="small">Use an imaginary trip; you do not need to share real travel details.</p>
+      <p class="callout"><strong>Start if useful:</strong> “In this picture, I can see …” · “A person is …” · “They are …” · “Maybe …” · “Next, they might …” · “I'd like to photograph … because …”</p>
+      <p class="small">You do not need to share a personal photo or real travel details.</p>
     </section>
 
     <section class="lesson-section" aria-labelledby="wrap">
