@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An English lesson about telling travel and photography stories using the past simple and articles.">
+  <title>Lesson 03: Stories in focus</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f7f4ed;
+      --surface: #fffefa;
+      --ink: #203437;
+      --muted: #526669;
+      --line: #d9e1d9;
+      --teal: #176b65;
+      --teal-dark: #10524e;
+      --coral: #bd634f;
+      --soft-teal: #e8f2ef;
+      --soft-coral: #fbefeb;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 1rem; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.6; }
+    header { padding: 3rem max(1.25rem, calc((100% - 880px) / 2)) 2.5rem; background: #e4efea; border-bottom: 1px solid var(--line); }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(200px, .75fr); align-items: center; gap: 2rem; }
+    .hero img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 14px; box-shadow: 0 12px 30px rgb(32 52 55 / 14%); }
+    .eyebrow { margin: 0 0 .4rem; color: var(--teal-dark); font-size: .82rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    h1, h2, h3 { line-height: 1.2; }
+    h1 { margin: 0; font-size: clamp(2.1rem, 6vw, 3.8rem); }
+    h2 { margin-top: 0; font-size: 1.65rem; }
+    h3 { margin-top: 1.6rem; margin-bottom: .5rem; }
+    main { width: min(880px, 100% - 2rem); margin: 2rem auto 4rem; }
+    .intro, .lesson-section { margin-bottom: 1.25rem; padding: clamp(1.1rem, 4vw, 2rem); background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 5px 20px rgb(32 52 55 / 4%); }
+    .intro { border-top: 4px solid var(--coral); }
+    .ru, .small { color: var(--muted); }
+    .small { font-size: .92rem; }
+    .meta, nav ul { display: flex; flex-wrap: wrap; gap: .5rem; padding: 0; list-style: none; }
+    .meta li { padding: .3rem .7rem; background: var(--soft-teal); border-radius: 99px; font-size: .9rem; }
+    progress { width: 100%; height: .8rem; accent-color: var(--teal); }
+    .progress-label { display: flex; justify-content: space-between; gap: .5rem; color: var(--muted); font-size: .9rem; }
+    nav a { display: inline-block; padding: .3rem .7rem; border: 1px solid #cbdcd5; border-radius: 99px; color: var(--teal-dark); font-size: .9rem; font-weight: 600; text-decoration: none; }
+    nav a:hover { background: var(--soft-teal); text-decoration: underline; }
+    .callout { padding: .85rem 1rem; background: var(--soft-coral); border-left: 4px solid var(--coral); border-radius: 4px 8px 8px 4px; }
+    .model { padding: .8rem 1rem; background: var(--soft-teal); border-radius: 8px; }
+    .word-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .6rem; }
+    .word { padding: .75rem; background: #f8faf6; border: 1px solid var(--line); border-radius: 10px; }
+    .word strong, .word span { display: block; }
+    .word strong { color: var(--teal-dark); }
+    .word span { color: var(--muted); font-size: .9rem; }
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .55rem; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    fieldset { min-width: 0; margin: 1rem 0; padding: 1rem; border: 1px solid var(--line); border-radius: 12px; }
+    legend { padding: 0 .35rem; font-weight: 700; }
+    label { display: block; margin: .45rem 0; cursor: pointer; }
+    input[type="radio"], input[type="checkbox"] { margin-right: .4rem; accent-color: var(--teal); }
+    button { margin: .3rem .45rem .3rem 0; padding: .65rem 1rem; border: 0; border-radius: 8px; background: var(--teal); color: white; font: inherit; font-weight: 700; cursor: pointer; }
+    button:hover { background: var(--teal-dark); }
+    a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid var(--coral); outline-offset: 2px; }
+    .feedback { min-height: 1.5em; margin: .35rem 0 0; color: var(--teal-dark); font-weight: 600; }
+    .result { margin: .8rem 0; padding: .8rem; background: var(--soft-teal); border-radius: 8px; }
+    .checkline { margin-top: 1rem; padding-top: .8rem; border-top: 1px solid var(--line); }
+    details { margin-top: 1rem; }
+    summary { width: fit-content; color: var(--teal-dark); font-weight: 700; cursor: pointer; }
+    blockquote { margin: 1rem 0; padding: .8rem 1rem; background: #f1f4ef; border-radius: 8px; }
+    .activity-grid { display: block; }
+    .activity-card { display: block; width: 100%; min-width: 0; margin: 0 0 1.25rem; padding: clamp(.8rem, 3vw, 1.25rem); border: 1px solid var(--line); border-radius: 12px; background: #f8faf6; }
+    .activity-card h3 { margin-top: .2rem; }
+    .activity-frame { width: 100%; height: clamp(430px, 58vw, 620px); overflow: hidden; border-radius: 8px; background: white; }
+    .activity-frame iframe { width: 100%; height: 100%; border: 0; }
+    .activity-card p:last-child { margin-bottom: 0; }
+    .ru-rule { margin: 1rem 0; padding: .85rem 1rem; background: #eef5f3; border-radius: 8px; }
+    .ru-rule strong { color: var(--teal-dark); }
+    .section-visual { margin: .8rem 0 1.25rem; }
+    .section-visual img { display: block; width: 100%; height: auto; max-height: 220px; object-fit: cover; border: 1px solid var(--line); border-radius: 12px; background: #f1f5ef; }
+    .section-visual figcaption { margin-top: .35rem; color: var(--muted); font-size: .86rem; }
+    @media (max-width: 560px) {
+      header { padding-top: 2rem; }
+      .hero { grid-template-columns: 1fr; gap: 1rem; }
+      .hero img { max-width: 360px; }
+      .intro, .lesson-section { border-radius: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Practical English · Lesson 03</p>
+        <h1>Stories in focus</h1>
+        <p>Tell the story behind a photograph.</p>
+      </div>
+      <img src="./images/lesson-03-hero.png" alt="A printed travel photograph beside a notebook in warm natural light" width="1536" height="1024">
+    </div>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="welcome">
+      <h2 id="welcome">A story from yesterday</h2>
+      <figure class="section-visual">
+        <img src="./images/lesson-03-hero.png" alt="A travel photograph and story notes on a café table" width="1536" height="1024" loading="lazy">
+        <figcaption>Finished events become a clear, complete story.</figcaption>
+      </figure>
+      <p class="ru" lang="ru">Вспомним слова из прошлых занятий и подробно потренируем Past Simple и артикли. Можно рассказывать как о реальных событиях, так и о вымышленных.</p>
+      <p>By the end, you can describe a finished experience, ask questions about it, and choose <strong>a / an</strong>, <strong>the</strong>, or no article in common situations.</p>
+      <ul class="meta"><li>About 85 minutes</li><li>Speaking + grammar</li><li>Teacher-led or self-study</li></ul>
+      <div class="progress-label"><span>Sections completed</span><span id="progress-text">0 of 7</span></div>
+      <progress id="progress" value="0" max="7">0 of 7</progress>
+      <p class="small">Tick sections as you finish. Answers and progress reset when the page is reloaded.</p>
+      <nav aria-label="Lesson sections">
+        <ul>
+          <li><a href="#review">1. Review</a></li><li><a href="#past">2. Past simple</a></li><li><a href="#articles">3. Articles</a></li>
+          <li><a href="#reading">4. Read</a></li><li><a href="#speaking">5. Speak</a></li><li><a href="#activities">6. Practice</a></li><li><a href="#wrap">7. Wrap-up</a></li><li><a href="#homework">Homework</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="review">
+      <h2 id="review">1. Bring your words back · 6 minutes</h2>
+      <figure class="section-visual">
+        <img src="./images/lesson-03-review.png" alt="Vocabulary cards for photography and travel arranged on a desk" width="1536" height="1024" loading="lazy">
+        <figcaption>Reuse vocabulary for light, places, permission, and photo captions.</figcaption>
+      </figure>
+      <p>Recall the words before opening the bank. Choose any three and use them in your own travel or photography sentences.</p>
+      <ol>
+        <li>What light do you like for a photo shoot? How do you plan a shoot?</li>
+        <li>What do you like to photograph when you explore a new place? What might you ask before photographing someone?</li>
+        <li>Imagine a customer asks for a photograph. What short text could you put under it?</li>
+      </ol>
+      <details>
+        <summary>Show the vocabulary from lessons 1 and 2</summary>
+        <div class="word-grid">
+          <div class="word"><strong>natural light · a photo shoot</strong><span lang="ru">естественный свет · фотосъёмка</span></div>
+          <div class="word"><strong>a mood board · a caption</strong><span lang="ru">мудборд · подпись к фото</span></div>
+          <div class="word"><strong>customers · friendly people</strong><span lang="ru">клиенты · дружелюбные люди</span></div>
+          <div class="word"><strong>landscapes · everyday life · sights</strong><span lang="ru">пейзажи · повседневная жизнь · достопримечательности</span></div>
+          <div class="word"><strong>explore · ask for permission</strong><span lang="ru">исследовать · попросить разрешения</span></div>
+          <div class="word"><strong>first · then · after that</strong><span lang="ru">сначала · затем · после этого</span></div>
+        </div>
+      </details>
+      <p class="small">Try again without the bank when you are ready.</p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="past">
+      <h2 id="past">2. Past simple: tell the story · 22 minutes</h2>
+      <figure class="section-visual">
+        <img src="./images/lesson-03-past.png" alt="A photographer reviewing three photographs taken during a past event" width="1536" height="1024" loading="lazy">
+        <figcaption>Past simple: a past verb, didn’t + base verb, or did + base verb.</figcaption>
+      </figure>
+      <p>Use the past simple for a finished action or situation in the past: <em>yesterday, last week, in 2024, two days ago</em>.</p>
+      <p class="ru" lang="ru">Past Simple помогает рассказать о завершённых событиях в прошлом. После did / didn't используем начальную форму глагола.</p>
+      <div class="ru-rule" lang="ru">
+        <strong>Как выбрать форму по-русски:</strong>
+        <ul>
+          <li><strong>Утверждение:</strong> действие уже закончилось → обычно берём вторую форму глагола: <em>go → went, take → took</em>; у регулярных глаголов добавляем <em>-ed</em>: <em>explore → explored</em>.</li>
+          <li><strong>Отрицание:</strong> переводите не как «не делал», а через вспомогательный глагол: <em>didn't + начальная форма</em>: <em>I didn't take — я не сделал фото</em>.</li>
+          <li><strong>Вопрос:</strong> ставим <em>Did</em> перед подлежащим, а смысловой глагол оставляем в начальной форме: <em>Did you take? — Вы сделали?</em></li>
+          <li><strong>Глагол to be — отдельный случай:</strong> для «я/он/она/оно» используем <em>was</em>, а для «мы/вы/они» — <em>were</em>. В вопросах меняем местами: <em>Were they friendly?</em></li>
+        </ul>
+      </div>
+      <h3>Notice the pattern</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Type</th><th>Form</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td>Statement</td><td>subject + past verb</td><td>She <strong>explored</strong> the old town. She <strong>took</strong> photos.</td></tr>
+            <tr><td>Negative</td><td>subject + didn't + base verb</td><td>She <strong>didn't take</strong> a bus.</td></tr>
+            <tr><td>Question</td><td>Did + subject + base verb?</td><td><strong>Did</strong> she <strong>take</strong> photos? Yes, she did. / No, she didn't.</td></tr>
+            <tr><td>Be: statement / negative</td><td>I / he / she / it <strong>was</strong>; you / we / they <strong>were</strong></td><td>It <strong>was</strong> sunny. The people <strong>weren't</strong> busy.</td></tr>
+            <tr><td>Be: question</td><td><strong>Was / Were</strong> + subject?</td><td><strong>Were</strong> the people friendly? Yes, they were.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Regular verbs often add <strong>-ed</strong>: visit → visited; live → lived; carry → carried; stop → stopped. Irregular verbs change differently: go → went; see → saw; take → took; shoot → shot; have → had; make → made.</p>
+      <div class="ru-rule" lang="ru">
+        <strong>Правописание правильных глаголов:</strong>
+        <ul>
+          <li>обычно <em>-ed</em>: <em>visit — visited</em>; после немой <em>e</em> добавляем только <em>-d</em>: <em>live — lived</em>;</li>
+          <li><em>study</em> заканчивается на согласную <em>y</em>: меняем <em>y</em> на <em>i</em> — <em>studied</em>; у <em>play</em> перед <em>y</em> гласная, поэтому просто <em>played</em>;</li>
+          <li>после одного ударного гласного и согласного удваиваем согласную: <em>stop — stopped</em>, <em>plan — planned</em>.</li>
+        </ul>
+        <strong>Что запомнить в did-вопросах:</strong> прошедшее время уже обозначено словом <em>did</em>, поэтому переводим глагол в начальную форму: <em>Did she go</em>, не <em>Did she went</em>. Так же после <em>didn't</em>: <em>She didn't go</em>, не <em>She didn't went</em>.
+      </div>
+      <div class="model"><strong>Think aloud:</strong> “Yesterday” tells me the action is finished. <em>Take</em> is irregular, so I say “I <strong>took</strong> a photo.” For a question, <em>did</em> already shows the past, so I use the base verb: “Did you <strong>take</strong> it?” For a state, I use <em>was</em>: “The light <strong>was</strong> beautiful.”</div>
+      <p class="callout"><strong>Watch out:</strong> Did you <strong>go</strong>? Not “Did you went?” · She <strong>didn't go</strong>. Not “didn't went.” · <strong>Were</strong> they friendly? Not “Did they be friendly?”</p>
+      <h3>We do: choose together</h3>
+      <p>Say why you chose the form. If unsure, return to the table before checking.</p>
+      <fieldset data-quiz="past-guided" data-answer="b" data-explanation="Yesterday calls for a finished past action; explore is regular: explored.">
+        <legend>1. Yesterday I ___ the old town.</legend>
+        <label><input type="radio" name="pg1" value="a"> explore</label><label><input type="radio" name="pg1" value="b"> explored</label><label><input type="radio" name="pg1" value="c"> exploring</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="past-guided" data-answer="c" data-explanation="After did, use the base verb: see.">
+        <legend>2. Did you ___ the sights?</legend>
+        <label><input type="radio" name="pg2" value="a"> saw</label><label><input type="radio" name="pg2" value="b"> seeing</label><label><input type="radio" name="pg2" value="c"> see</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="past-guided" data-answer="a" data-explanation="People is plural, so use were.">
+        <legend>3. The people ___ friendly.</legend>
+        <label><input type="radio" name="pg3" value="a"> were</label><label><input type="radio" name="pg3" value="b"> was</label><label><input type="radio" name="pg3" value="c"> did</label>
+        <p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <button type="button" data-check="past-guided">Check guided practice</button>
+      <div class="result" id="result-past-guided" aria-live="polite">Not checked yet.</div>
+      <p class="small">Can you explain why <em>did</em> is followed by a base verb? If not, try another example together before moving on.</p>
+      <h3>You do: try independently</h3>
+      <p>Choose an answer for each question. Check after the first three, then continue. Return to the model if needed.</p>
+      <fieldset data-quiz="past-independent" data-answer="b" data-explanation="The past form of take is took.">
+        <legend>1. Last weekend I ___ photos of everyday life.</legend>
+        <label><input type="radio" name="pi1" value="a"> take</label><label><input type="radio" name="pi1" value="b"> took</label><label><input type="radio" name="pi1" value="c"> taked</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="past-independent" data-answer="a" data-explanation="After didn't, use the base verb: carry.">
+        <legend>2. She didn't ___ a heavy bag.</legend>
+        <label><input type="radio" name="pi2" value="a"> carry</label><label><input type="radio" name="pi2" value="b"> carried</label><label><input type="radio" name="pi2" value="c"> carrying</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="past-independent" data-answer="c" data-explanation="Use did + subject + base verb for this question.">
+        <legend>3. ___ you ask for permission before the photo?</legend>
+        <label><input type="radio" name="pi3" value="a"> Were</label><label><input type="radio" name="pi3" value="b"> Do</label><label><input type="radio" name="pi3" value="c"> Did</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="past-independent" data-answer="b" data-explanation="Shoot is irregular: shoot → shot.">
+        <legend>4. We ___ portraits in natural light yesterday.</legend>
+        <label><input type="radio" name="pi4" value="a"> shooted</label><label><input type="radio" name="pi4" value="b"> shot</label><label><input type="radio" name="pi4" value="c"> shoot</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="past-independent" data-answer="a" data-explanation="The hotel is singular, so use was.">
+        <legend>5. The hotel ___ opposite the museum.</legend>
+        <label><input type="radio" name="pi5" value="a"> was</label><label><input type="radio" name="pi5" value="b"> were</label><label><input type="radio" name="pi5" value="c"> did</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="past-independent" data-answer="c" data-explanation="Use were to ask a past question about plural customers.">
+        <legend>6. ___ the customers happy with the photos?</legend>
+        <label><input type="radio" name="pi6" value="a"> Was</label><label><input type="radio" name="pi6" value="b"> Did</label><label><input type="radio" name="pi6" value="c"> Were</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="past-independent" data-answer="a" data-explanation="After did, use go, not went.">
+        <legend>7. Which question is correct?</legend>
+        <label><input type="radio" name="pi7" value="a"> Where did you go?</label><label><input type="radio" name="pi7" value="b"> Where did you went?</label><label><input type="radio" name="pi7" value="c"> Where you did go?</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="past-independent" data-answer="b" data-explanation="Use weren't with the plural noun people: there weren't many people.">
+        <legend>8. There ___ many people at the museum yesterday.</legend>
+        <label><input type="radio" name="pi8" value="a"> wasn't</label><label><input type="radio" name="pi8" value="b"> weren't</label><label><input type="radio" name="pi8" value="c"> didn't</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <button type="button" data-check="past-independent">Check past simple</button>
+      <div class="result" id="result-past-independent" aria-live="polite">Not checked yet.</div>
+      <p><strong>Say it yourself:</strong> Tell a true or imaginary story in three sentences: one positive, one negative, and one with <em>was / were</em>. Then ask a question with <em>Did …?</em></p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="articles">
+      <h2 id="articles">3. Articles: a, an, the or nothing? · 22 minutes</h2>
+      <figure class="section-visual">
+        <img src="./images/lesson-03-articles.png" alt="A café scene showing one specific place and a general street view" width="1536" height="1024" loading="lazy">
+        <figcaption>First mention → a / an; known or specific → the; general → no article.</figcaption>
+      </figure>
+      <p>Articles help a listener understand whether you mean one non-specific thing or a particular thing you both can identify.</p>
+      <p class="ru" lang="ru"><strong>a / an</strong> — один из многих; <strong>the</strong> — конкретный, понятный собеседнику предмет; иногда артикль не нужен.</p>
+      <div class="ru-rule" lang="ru">
+        <strong>Алгоритм выбора артикля:</strong>
+        <ol>
+          <li>Это исчисляемое существительное в единственном числе? Если да, нужен артикль или притяжательное слово: <em>a photo / the photo / my photo</em>.</li>
+          <li>Мы называем предмет впервые и не уточняем какой именно → <em>a / an</em>: <em>I saw a café</em>.</li>
+          <li>Собеседник уже знает предмет, он был упомянут, виден или уникален → <em>the</em>: <em>The café was opposite the museum</em>.</li>
+          <li>Мы говорим обо всех предметах или явлениях такого типа? Для множественного числа и неисчисляемых существительных артикль не нужен: <em>I like landscapes / natural light</em>.</li>
+        </ol>
+        <strong>a или an?</strong> Выбираем по звуку, а не по букве: <em>a university</em>, но <em>an old town</em>; в слове <em>hour</em> буква h не читается, поэтому <em>an hour</em>.
+      </div>
+      <h3>Build the picture</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Choice</th><th>When?</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>a / an</strong></td><td>One non-specific, singular countable thing; often first mention.</td><td>I saw <strong>a</strong> café. She took <strong>an</strong> interesting photo.</td></tr>
+            <tr><td><strong>the</strong></td><td>A specific thing the listener can identify, including a thing already introduced.</td><td><strong>The</strong> café was opposite the museum.</td></tr>
+            <tr><td><strong>no article (—)</strong></td><td>Plural or uncountable nouns when speaking generally.</td><td>I like <strong>—</strong> landscapes. <strong>—</strong> natural light is useful.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Choose <strong>a / an by sound</strong>: <em>a</em> photo, <em>a</em> university (/yoo/ sound); <em>an</em> old town, <em>an</em> hour (silent h). A singular countable noun usually needs a determiner: <em>a photo</em>, <em>the photo</em>, or <em>my photo</em> — not “I took photo.”</p>
+      <p>Use <strong>the</strong> when the context makes something specific, even on first mention: “Please close <em>the</em> door” (both speakers know which). Most country and city names have no article: <em>Japan, Paris</em>; some names use <em>the</em>, such as <em>the Maldives</em>. The same noun can be general or specific: “I love <em>landscapes</em>” but “<em>The landscapes</em> in your photos are beautiful.”</p>
+      <div class="model"><strong>Think aloud:</strong> “I saw <strong>a</strong> café.” It is one café, introduced for the first time. “<strong>The</strong> café was opposite the museum.” Now we know which café. “I like <strong>—</strong> cafés.” Here I mean cafés in general, not a particular café.</div>
+      <p class="callout"><strong>Watch out:</strong> A first mention is not always <em>a</em>: “I visited <strong>the</strong> Eiffel Tower” refers to a particular, unique landmark. Don't use <em>a / an</em> with plural nouns: say “I took <strong>—</strong> photos” or “I took <strong>a</strong> photo.”</p>
+      <h3>We do: choose together</h3>
+      <fieldset data-quiz="articles-guided" data-answer="a" data-explanation="One non-specific photo is singular and countable: a photo.">
+        <legend>1. I took ___ photo of a landscape.</legend>
+        <label><input type="radio" name="ag1" value="a"> a</label><label><input type="radio" name="ag1" value="b"> an</label><label><input type="radio" name="ag1" value="c"> — (no article)</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="articles-guided" data-answer="b" data-explanation="The photo has already been introduced, so it is specific: the photo.">
+        <legend>2. I took a photo. ___ photo showed the old town.</legend>
+        <label><input type="radio" name="ag2" value="a"> A</label><label><input type="radio" name="ag2" value="b"> The</label><label><input type="radio" name="ag2" value="c"> — (no article)</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="articles-guided" data-answer="c" data-explanation="Landscapes is plural and general here, so use no article.">
+        <legend>3. I love photographing ___ landscapes in general.</legend>
+        <label><input type="radio" name="ag3" value="a"> a</label><label><input type="radio" name="ag3" value="b"> the</label><label><input type="radio" name="ag3" value="c"> — (no article)</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <button type="button" data-check="articles-guided">Check guided practice</button>
+      <div class="result" id="result-articles-guided" aria-live="polite">Not checked yet.</div>
+      <p class="small">Explain the difference between “a photo” and “the photo.” If needed, introduce another object together before continuing.</p>
+      <h3>You do: try independently</h3>
+      <p>Choose the best answer in each context. Check after the first three, then continue. <strong>—</strong> means no article.</p>
+      <fieldset data-quiz="articles-independent" data-answer="c" data-explanation="Old begins with a vowel sound: an old town.">
+        <legend>1. We explored ___ old town on our trip.</legend>
+        <label><input type="radio" name="ai1" value="a"> a</label><label><input type="radio" name="ai1" value="b"> —</label><label><input type="radio" name="ai1" value="c"> an</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="articles-independent" data-answer="a" data-explanation="The café is already introduced, so both sentences refer to the same café.">
+        <legend>2. We found a café. ___ café was opposite our hotel.</legend>
+        <label><input type="radio" name="ai2" value="a"> The</label><label><input type="radio" name="ai2" value="b"> A</label><label><input type="radio" name="ai2" value="c"> —</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="articles-independent" data-answer="b" data-explanation="Natural light is uncountable and general here: no article.">
+        <legend>3. I like using ___ natural light in my work.</legend>
+        <label><input type="radio" name="ai3" value="a"> a</label><label><input type="radio" name="ai3" value="b"> —</label><label><input type="radio" name="ai3" value="c"> an</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="articles-independent" data-answer="a" data-explanation="An hour begins with a vowel sound because the h is silent.">
+        <legend>4. The photo shoot lasted ___ hour.</legend>
+        <label><input type="radio" name="ai4" value="a"> an</label><label><input type="radio" name="ai4" value="b"> a</label><label><input type="radio" name="ai4" value="c"> —</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="articles-independent" data-answer="c" data-explanation="University starts with a /yoo/ consonant sound: a university.">
+        <legend>5. We saw ___ university near the hotel.</legend>
+        <label><input type="radio" name="ai5" value="a"> an</label><label><input type="radio" name="ai5" value="b"> —</label><label><input type="radio" name="ai5" value="c"> a</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="articles-independent" data-answer="b" data-explanation="These are specific landscapes: the ones in the photos we are looking at.">
+        <legend>6. Look at these photos. ___ landscapes in them are beautiful.</legend>
+        <label><input type="radio" name="ai6" value="a"> A</label><label><input type="radio" name="ai6" value="b"> The</label><label><input type="radio" name="ai6" value="c"> An</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="articles-independent" data-answer="a" data-explanation="Japan normally has no article.">
+        <legend>7. She visited ___ Japan last year.</legend>
+        <label><input type="radio" name="ai7" value="a"> —</label><label><input type="radio" name="ai7" value="b"> a</label><label><input type="radio" name="ai7" value="c"> the</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="articles-independent" data-answer="c" data-explanation="The Maldives is a country name that takes the.">
+        <legend>8. They went to ___ Maldives for their holiday.</legend>
+        <label><input type="radio" name="ai8" value="a"> a</label><label><input type="radio" name="ai8" value="b"> —</label><label><input type="radio" name="ai8" value="c"> the</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <button type="button" data-check="articles-independent">Check articles</button>
+      <div class="result" id="result-articles-independent" aria-live="polite">Not checked yet.</div>
+      <p><strong>Say it yourself:</strong> Introduce one object with <em>a / an</em>, say something else about <em>the</em> object, and then make a general sentence using a plural noun or natural light.</p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="reading">
+      <h2 id="reading">4. Read: the story behind a photo · 8 minutes</h2>
+      <figure class="section-visual">
+        <img src="./images/lesson-03-reading.png" alt="A chronological photo strip showing planning, exploring, photographing, and captioning" width="1536" height="1024" loading="lazy">
+        <figcaption>Signal the sequence with first, then, after that, and later.</figcaption>
+      </figure>
+      <p>Read once for the story. Then notice past verbs and articles; answer the questions below.</p>
+      <blockquote>
+        Last Saturday, Maya visited an old town for a photo shoot. First, she made a mood board. Then she explored the streets and saw a small café opposite a museum. The café had a blue door and beautiful natural light. She asked a customer for permission and took a photo. The customer was friendly. Later, Maya wrote a caption for the photo: “Everyday life in the old town.”
+      </blockquote>
+      <fieldset data-quiz="reading" data-answer="b" data-explanation="Maya made a mood board before exploring the streets.">
+        <legend>1. What did Maya do first?</legend>
+        <label><input type="radio" name="r1" value="a"> She wrote a caption.</label><label><input type="radio" name="r1" value="b"> She made a mood board.</label><label><input type="radio" name="r1" value="c"> She visited the museum.</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="reading" data-answer="c" data-explanation="She asked a customer for permission before taking a photo.">
+        <legend>2. Who did she ask for permission?</legend>
+        <label><input type="radio" name="r2" value="a"> A museum guide</label><label><input type="radio" name="r2" value="b"> A hotel receptionist</label><label><input type="radio" name="r2" value="c"> A customer</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <fieldset data-quiz="reading" data-answer="a" data-explanation="The café refers back to the café introduced in the previous sentence.">
+        <legend>3. Why does the story say “the café” in the next sentence?</legend>
+        <label><input type="radio" name="r3" value="a"> We already know which café.</label><label><input type="radio" name="r3" value="b"> All cafés always take the.</label><label><input type="radio" name="r3" value="c"> Café begins with a vowel sound.</label><p class="feedback" aria-live="polite"></p>
+      </fieldset>
+      <button type="button" data-check="reading">Check reading</button>
+      <div class="result" id="result-reading" aria-live="polite">Not checked yet.</div>
+      <p><strong>Retell:</strong> Close the text or look away. Use <em>first, then, after that</em> to retell what happened. Find two irregular past verbs when you check.</p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="speaking">
+      <h2 id="speaking">5. Your turn: a photo story · 8 minutes</h2>
+      <figure class="section-visual">
+        <img src="./images/lesson-03-speaking.png" alt="A learner speaking beside a photograph of an old-town café" width="1536" height="1024" loading="lazy">
+        <figcaption>Use one photograph as a prompt, then speak for about one minute.</figcaption>
+      </figure>
+      <p>Choose a real or imagined photo from a trip or photo shoot. Tell its story aloud for about one minute.</p>
+      <ol>
+        <li>Where were you? What was the place like? What did you see?</li>
+        <li>What did you do first, then, and after that? Did you ask anyone for permission?</li>
+        <li>Introduce an object with <em>a / an</em>, then say more about <em>the</em> object. What caption would you give the photo, and why?</li>
+      </ol>
+      <p class="callout"><strong>Useful starts:</strong> “Last … I went to …” · “I saw a / an … The … was …” · “First, I … Then, I …” · “I didn't …” · “My caption is … because …”</p>
+      <p>With a teacher, invite two follow-up questions beginning <em>Did you …?</em> or <em>Was / Were …?</em> Alone, ask and answer them aloud. Repeat the story with fewer prompts.</p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="activities">
+      <h2 id="activities">6. Extra practice: choose an activity · 12 minutes</h2>
+      <figure class="section-visual">
+        <img src="./images/lesson-03-activities.png" alt="A learner completing an English quiz on a laptop" width="1536" height="1024" loading="lazy">
+        <figcaption>Choose, check, correct, and explain each answer.</figcaption>
+      </figure>
+      <p class="ru" lang="ru">Сначала проговорите правило вслух по-русски, затем выполните задание на английском. Старайтесь объяснить ошибки простыми фразами.</p>
+      <div class="activity-grid">
+        <article class="activity-card">
+          <h3>Past simple: regular and irregular</h3>
+          <p class="small">Wordwall · выберите правильную форму прошедшего времени.</p>
+          <div class="activity-frame">
+            <iframe title="Wordwall activity: Past Simple regular and irregular verbs" src="https://wordwall.net/embed/8eb33ec9fc1b47afa49c63bdb87699c7?themeId=50&amp;ref=oembed" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <p><a href="https://wordwall.net/resource/117946392/ingilizce/past-simple-regular-and-irregular-verbs" target="_blank" rel="noopener noreferrer">Открыть Wordwall в новой вкладке</a></p>
+        </article>
+        <article class="activity-card">
+          <h3>Articles: a, an, the or no article</h3>
+          <p class="small">Wordwall · выберите артикль по смыслу контекста.</p>
+          <div class="activity-frame">
+            <iframe title="Wordwall activity: Articles A, An, The" src="https://wordwall.net/embed/ac335ff9b66242f39a7a0f28fd70923b?themeId=1&amp;ref=oembed" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <p><a href="https://wordwall.net/resource/90745936/english/articles-a-an-the" target="_blank" rel="noopener noreferrer">Открыть Wordwall в новой вкладке</a></p>
+        </article>
+        <article class="activity-card">
+          <h3>Fairy-tale story: put verbs in the past</h3>
+          <p class="small">H5P · заполните пропуски и проверьте каждое предложение.</p>
+          <div class="activity-frame">
+            <iframe title="H5P activity: fill fairy-tale gaps with past verbs" src="https://h5p.org/h5p/embed/1104071" loading="lazy" allowfullscreen></iframe>
+          </div>
+          <p><a href="https://h5p.org/h5p/embed/1104071" target="_blank" rel="noopener noreferrer">Открыть H5P в новой вкладке</a></p>
+        </article>
+      </div>
+      <p class="callout"><strong>После активности:</strong> выпишите 3 предложения, в которых допустили ошибку, исправьте их и объясните правило по-русски: почему тут <em>-ed</em>, неправильная форма, <em>did</em> или артикль.</p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="wrap">
+      <h2 id="wrap">7. Before you go · 4 minutes</h2>
+      <figure class="section-visual">
+        <img src="./images/lesson-03-wrap.png" alt="A calm review scene with past-time, question, and article cues" width="1536" height="1024" loading="lazy">
+        <figcaption>Review the tense, question form, and article choice before leaving.</figcaption>
+      </figure>
+      <ol>
+        <li>Say one thing you did yesterday and one thing you didn't do.</li>
+        <li>Ask a past question about a photo shoot.</li>
+        <li>Complete aloud: “I saw ___ camera. ___ camera was old.” Explain your choices.</li>
+      </ol>
+      <details><summary>Check the last answer</summary><p>“I saw <strong>a</strong> camera. <strong>The</strong> camera was old.” First we introduce one camera; then we refer to the same one.</p></details>
+      <p class="small">Choose one point to practise again. This page does not send or store answers.</p>
+      <label class="checkline"><input type="checkbox" data-complete> I have finished this section</label>
+    </section>
+
+    <section class="lesson-section" aria-labelledby="homework">
+      <h2 id="homework">Homework: the story behind a picture · 15 minutes</h2>
+      <figure class="section-visual">
+        <img src="./images/lesson-03-homework.png" alt="A photograph, notebook, and pen prepared for a homework story" width="1536" height="1024" loading="lazy">
+        <figcaption>Choose a picture, prepare a story, and write a caption.</figcaption>
+      </figure>
+      <p>Choose a picture or imagine one. Prepare a one- to two-minute spoken story about a real or imaginary day behind it.</p>
+      <ol>
+        <li>Include where you went, what you saw, and what happened first, then and after that. Use at least three past verbs, including one irregular verb.</li>
+        <li>Introduce one thing with <em>a / an</em> and refer to it again with <em>the</em>. Add a caption and explain why you chose it.</li>
+        <li>Ask yourself one <em>Did …?</em> question and answer it. Practise twice, using fewer notes the second time. Bring the picture or describe the imagined scene next lesson.</li>
+      </ol>
+      <p class="small">You do not need to share a personal photo or real travel details.</p>
+    </section>
+  </main>
+  <script>
+    document.querySelectorAll("[data-check]").forEach(button => {
+      button.addEventListener("click", () => {
+        const section = button.dataset.check;
+        const questions = [...document.querySelectorAll(`[data-quiz="${section}"]`)];
+        let answered = 0;
+        let correct = 0;
+        questions.forEach(question => {
+          const answer = question.querySelector("input:checked");
+          const feedback = question.querySelector(".feedback");
+          if (!answer) {
+            feedback.textContent = "Not answered yet.";
+            return;
+          }
+          answered += 1;
+          if (answer.value === question.dataset.answer) {
+            correct += 1;
+            feedback.textContent = `Correct. ${question.dataset.explanation}`;
+          } else {
+            feedback.textContent = `Have another look. ${question.dataset.explanation}`;
+          }
+        });
+        document.getElementById(`result-${section}`).textContent =
+          `${correct} correct; ${answered} of ${questions.length} answered. You can try again.`;
+      });
+    });
+
+    document.querySelectorAll("[data-complete]").forEach(item => {
+      item.addEventListener("change", () => {
+        const completed = document.querySelectorAll("[data-complete]:checked").length;
+        document.getElementById("progress").value = completed;
+        document.getElementById("progress-text").textContent = `${completed} of 7`;
+      });
+    });
+  </script>
+</body>
+</html>
